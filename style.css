@@ -231,6 +231,21 @@ p { margin: 0; text-wrap: pretty; }
 
 .pied { width: var(--large); margin: 0 auto; padding: 28px 0 40px; border-top: 1px solid var(--trait); display: flex; justify-content: space-between; color: var(--pale); font-size: 0.9rem; }
 .pied .marque { font-size: 1.05rem; color: var(--encre); }
+.pied-liens { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.pied-liens a { color: var(--doux); }
+.pied-liens a:hover { color: var(--encre); }
+@media (max-width: 560px) { .pied { flex-direction: column; gap: 16px; } }
+
+/* ---------- Pages légales ---------- */
+.legal { width: min(720px, calc(100vw - 48px)); margin: 0 auto; padding: 130px 0 90px; }
+.legal h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.02; }
+.legal .maj { color: var(--pale); margin-top: 12px; }
+.legal .intro { font-size: 1.15rem; margin-top: 32px; }
+.legal h2 { font-size: 1.35rem; line-height: 1.2; margin: 44px 0 0; padding-top: 18px; border-top: 1px solid var(--trait); }
+.legal p, .legal ul { margin: 12px 0 0; max-width: 68ch; }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin-top: 6px; }
+.legal a { color: var(--froid); }
 
 /* ---------- Révélation au défilement ---------- */
 /* Le texte est là tout de suite : pas d'apparition au défilement. */
