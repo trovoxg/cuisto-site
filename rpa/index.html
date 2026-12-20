@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuisto pour les résidences pour aînés</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="description" content="Cuisto tient les registres de salubrité de la cuisine d&#x27;une résidence pour aînés : températures, service, nettoyage, avec toute l&#x27;équipe sur le même registre.">
+<meta name="theme-color" content="#fafbfa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="../style.css?v=3">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <a class="marque" href="../" aria-label="Cuisto, accueil">Cuisto</a>
+  <nav aria-label="Principal">
+    <a href="#equipe">L'équipe</a>
+    <a href="#capteurs">Capteurs</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="bouton petit" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+</header>
+
+<main id="contenu">
+
+<section class="heros">
+  <div class="heros-texte">
+    <h1 class="titre-anime" aria-label="La cuisine de la résidence, tenue à jour, jour et nuit."><span class="ligne"><span>La cuisine</span></span><span class="ligne"><span>de la résidence,</span></span><span class="ligne"><span>tenue à jour,</span></span><span class="ligne"><span class="doux">jour et nuit.</span></span></h1>
+    <p class="chapeau apparait" style="--d:520ms">Les résidents mangent trois repas par jour, sept jours sur sept, avec des équipes qui se relaient. Cuisto garde un seul registre pour tout le monde : températures, service, refroidissement, nettoyage.</p>
+    <div class="actions apparait" style="--d:640ms">
+      <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+      <a class="lien-fleche" href="#equipe">Voir comment ça marche</a>
+    </div>
+    <p class="mini apparait" style="--d:740ms">Sur iPhone et Android. Rien à installer.</p>
+  </div>
+  <div class="heros-visuel" id="heros-visuel">
+    <div class="telephone incline" id="tel-heros">
+      <div class="ecran"><img src="../img/aujourdhui.jpg" width="692" height="1498" alt="L'écran Aujourd'hui de Cuisto : ce qui reste à faire dans la journée." fetchpriority="high"></div>
+    </div>
+    <div class="notif" id="notif">
+      <span class="pastille-ok" aria-hidden="true"></span>
+      <span><b>Chariot de service chaud : 68&nbsp;°C</b><small>Noté par Sylvie à 11 h 42 · conforme</small></span>
+    </div>
+  </div>
+</section>
+
+<section class="debut">
+  <h2 class="revele">Pensé pour votre cuisine.</h2>
+  <ol class="trois"><li class="revele" style="--d:0ms"><b>Les mêmes règles qu&#x27;un restaurant</b><p>4&nbsp;°C au frigo, 60&nbsp;°C au service, refroidissement en 6 heures. Cuisto connaît les chiffres et avertit quand ça dépasse.</p></li><li class="revele" style="--d:90ms"><b>Des équipes qui se relaient</b><p>Jour, soir, fin de semaine : chaque personne note sur son téléphone, et la relève voit ce qui est fait et ce qui reste.</p></li><li class="revele" style="--d:180ms"><b>Prêt pour toute visite</b><p>Un PDF complet pour l&#x27;inspecteur, la direction ou une visite de certification, avec les problèmes et les mesures prises.</p></li></ol>
+</section>
+
+<section class="rapport" id="equipe">
+  <div class="rapport-texte revele">
+    <h2>Un registre pour toute l&#x27;équipe.</h2>
+    <p>Le cuisinier du matin, l&#x27;aide de cuisine du soir, la direction de chez elle : tout le monde voit le même registre. Chaque note garde le prénom de qui l&#x27;a faite.</p>
+    <ul class="liste-traits"><li>Une invitation par texto, sans compte ni mot de passe</li><li>Marche sans réseau, se met à jour tout seul</li><li>Un accès qu&#x27;on peut couper quand quelqu&#x27;un part</li></ul>
+  </div>
+  <ul class="fil" aria-label="Exemple de ce que l'équipe note"><li class="revele" style="--d:0ms"><span class="initiale" aria-hidden="true">S</span><span><b>Sylvie : Frigo de la cuisine, 3,1&nbsp;°C</b><small>7 h 05 · ouverture</small></span></li><li class="revele" style="--d:140ms"><span class="initiale" aria-hidden="true">M</span><span><b>Marc : Chariots et plateaux désinfectés</b><small>13 h 20 · nettoyage du jour</small></span></li><li class="revele" style="--d:280ms"><span class="pastille-chaud" aria-hidden="true"></span><span><b>Congélateur 2 : -12&nbsp;°C</b><small>Capteur · 3 h 10 · trop chaud, noté au registre</small></span></li></ul>
+</section>
+
+<section class="regles" id="capteurs">
+  <div class="entete revele">
+    <h2>Les frigos surveillés, même quand personne n'est là.</h2>
+    <p>Un petit capteur sans fil dans chaque frigo et congélateur note la température tout seul, même la nuit et la fin de semaine. Cuisto l&#x27;inscrit au registre et le montre en rouge si ça chauffe.</p>
+  </div>
+  <div class="thermo" id="thermo">
+    <div class="thermo-piste"><div class="thermo-mercure"></div></div>
+    <ol class="thermo-points">
+      <li style="--t:-18; --i:0"><b data-compte="-18">-18</b><span>°C</span><small>Congélateur, au maximum</small></li>
+      <li style="--t:4; --i:1"><b data-compte="4">4</b><span>°C</span><small>Réfrigérateur, au maximum</small></li>
+      <li style="--t:21; --i:2" class="bas"><b data-compte="21">21</b><span>°C</span><small>Refroidissement : atteint en moins de 2 h</small></li>
+      <li style="--t:60; --i:3"><b data-compte="60">60</b><span>°C</span><small>Plats chauds au service, au minimum</small></li>
+      <li style="--t:74; --i:4" class="bas"><b data-compte="74">74</b><span>°C</span><small>Volaille, au cœur</small></li>
+    </ol>
+  </div>
+  <p class="sources revele">Règles du MAPAQ et de Santé Canada. Cuisto aide à tenir les registres ; il ne remplace pas l'inspection.</p>
+</section>
+
+<section class="questions" id="questions">
+  <h2 class="revele">Questions</h2>
+  <div class="faq"><details><summary>Est-ce que Cuisto marche pour une résidence de plusieurs étages ?</summary><p>Oui. Ajoutez chaque frigo, cuisinette d&#x27;étage et chariot de service avec le nom que l&#x27;équipe utilise. Chaque personne note sur son propre téléphone.</p></details><details><summary>Les données des résidents sont-elles dans Cuisto ?</summary><p>Non. Cuisto garde seulement les registres de la cuisine : températures, nettoyage, livraisons. Aucun renseignement sur les résidents.</p></details><details><summary>Est-ce que Cuisto remplace l&#x27;inspection ou la certification ?</summary><p>Non. C&#x27;est un outil pour tenir les registres proprement et repérer un problème à temps. Il ne donne aucune attestation.</p></details><details><summary>Et si on a plusieurs résidences ?</summary><p>Chaque résidence a son propre registre. Écrivez-nous pour en ouvrir plusieurs.</p></details></div>
+</section>
+
+<section class="fin">
+  <h2 class="revele">Fermez le cahier.</h2>
+  <p class="revele" style="--d:80ms">Essayez Cuisto dans votre cuisine cette semaine.</p>
+  <a class="bouton grand revele" style="--d:160ms" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+</section>
+
+</main>
+
+<footer class="pied">
+  <a class="marque" href="../">Cuisto</a>
+  <span>© 2026 Cuisto</span>
+</footer>
+
+<script src="../site.js?v=3"></script>
+</body>
+</html>
