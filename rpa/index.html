@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="sauter" href="#contenu">Aller au contenu</a>
@@ -41,10 +41,6 @@
     <div class="telephone incline" id="tel-heros">
       <div class="ecran"><img src="../img/aujourdhui.jpg" width="692" height="1498" alt="L'écran Aujourd'hui de Cuisto : ce qui reste à faire dans la journée." fetchpriority="high"></div>
     </div>
-    <div class="notif" id="notif">
-      <span class="pastille-ok" aria-hidden="true"></span>
-      <span><b>Chariot de service chaud : 68&nbsp;°C</b><small>Noté par Sylvie à 11 h 42 · conforme</small></span>
-    </div>
   </div>
 </section>
 
@@ -59,7 +55,7 @@
     <p>Le cuisinier du matin, l&#x27;aide de cuisine du soir, la direction de chez elle : tout le monde voit le même registre. Chaque note garde le prénom de qui l&#x27;a faite.</p>
     <ul class="liste-traits"><li>Une invitation par texto, sans compte ni mot de passe</li><li>Marche sans réseau, se met à jour tout seul</li><li>Un accès qu&#x27;on peut couper quand quelqu&#x27;un part</li></ul>
   </div>
-  <ul class="fil" aria-label="Exemple de ce que l'équipe note"><li class="revele" style="--d:0ms"><span class="initiale" aria-hidden="true">S</span><span><b>Sylvie : Frigo de la cuisine, 3,1&nbsp;°C</b><small>7 h 05 · ouverture</small></span></li><li class="revele" style="--d:140ms"><span class="initiale" aria-hidden="true">M</span><span><b>Marc : Chariots et plateaux désinfectés</b><small>13 h 20 · nettoyage du jour</small></span></li><li class="revele" style="--d:280ms"><span class="pastille-chaud" aria-hidden="true"></span><span><b>Congélateur 2 : -12&nbsp;°C</b><small>Capteur · 3 h 10 · trop chaud, noté au registre</small></span></li></ul>
+  <ul class="fil" aria-label="Exemple de ce que l'équipe note"><li><span class="heure">7&nbsp;h&nbsp;05</span><span><b>Sylvie : Frigo de la cuisine, 3,1&nbsp;°C</b><small>Ouverture</small></span></li><li><span class="heure">13&nbsp;h&nbsp;20</span><span><b>Marc : Chariots et plateaux désinfectés</b><small>Nettoyage du jour</small></span></li><li class="chaud"><span class="heure">3&nbsp;h&nbsp;10</span><span><b>Congélateur 2 : -12&nbsp;°C</b><small>Capteur : trop chaud, noté au registre</small></span></li></ul>
 </section>
 
 <section class="regles" id="capteurs">

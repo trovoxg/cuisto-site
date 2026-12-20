@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=5">
 </head>
 <body>
 <a class="sauter" href="#contenu">Aller au contenu</a>
@@ -41,10 +41,6 @@
     <div class="telephone incline" id="tel-heros">
       <div class="ecran"><img src="../img/aujourdhui.jpg" width="692" height="1498" alt="L'écran Aujourd'hui de Cuisto : ce qui reste à faire dans la journée." fetchpriority="high"></div>
     </div>
-    <div class="notif" id="notif">
-      <span class="pastille-ok" aria-hidden="true"></span>
-      <span><b>Frigo des biberons : 3,4&nbsp;°C</b><small>Noté par Nadia à 7 h 18 · conforme</small></span>
-    </div>
   </div>
 </section>
 
@@ -59,7 +55,7 @@
     <p>La cuisinière note pendant la journée, la remplaçante prend le relais quand elle est absente, et la direction voit tout de son côté. Chaque note garde le prénom de qui l&#x27;a faite.</p>
     <ul class="liste-traits"><li>Une invitation par texto, sans compte ni mot de passe</li><li>La remplaçante sait tout de suite quoi faire</li><li>Un accès qu&#x27;on peut couper quand quelqu&#x27;un part</li></ul>
   </div>
-  <ul class="fil" aria-label="Exemple de ce que l'équipe note"><li class="revele" style="--d:0ms"><span class="initiale" aria-hidden="true">N</span><span><b>Nadia : Frigo des biberons, 3,4&nbsp;°C</b><small>7 h 18 · ouverture</small></span></li><li class="revele" style="--d:140ms"><span class="initiale" aria-hidden="true">N</span><span><b>Nadia : Chaises hautes désinfectées</b><small>12 h 05 · après le dîner</small></span></li><li class="revele" style="--d:280ms"><span class="pastille-chaud" aria-hidden="true"></span><span><b>Congélateur : -11&nbsp;°C</b><small>Capteur · 2 h 40 · trop chaud, noté au registre</small></span></li></ul>
+  <ul class="fil" aria-label="Exemple de ce que l'équipe note"><li><span class="heure">7&nbsp;h&nbsp;18</span><span><b>Nadia : Frigo des biberons, 3,4&nbsp;°C</b><small>Ouverture</small></span></li><li><span class="heure">12&nbsp;h&nbsp;05</span><span><b>Nadia : Chaises hautes désinfectées</b><small>Après le dîner</small></span></li><li class="chaud"><span class="heure">2&nbsp;h&nbsp;40</span><span><b>Congélateur : -11&nbsp;°C</b><small>Capteur : trop chaud, noté au registre</small></span></li></ul>
 </section>
 
 <section class="regles" id="capteurs">

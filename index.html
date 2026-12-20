@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="sauter" href="#contenu">Aller au contenu</a>
@@ -50,10 +50,6 @@
   <div class="heros-visuel" id="heros-visuel">
     <div class="telephone incline" id="tel-heros">
       <div class="ecran"><img src="img/aujourdhui.jpg" width="692" height="1498" alt="L'écran Aujourd'hui de Cuisto : relevés à faire, refroidissement en retard, préparations à jeter." fetchpriority="high"></div>
-    </div>
-    <div class="notif" id="notif">
-      <span class="pastille-ok" aria-hidden="true"></span>
-      <span><b>Frigo de la cuisine : 3,2 °C</b><small>Noté à 8 h 02 · conforme</small></span>
     </div>
   </div>
 </section>
@@ -156,41 +152,35 @@
 
 <!-- Prix -->
 <section class="prix" id="prix">
-  <div class="revele">
+  <div>
     <h2>Un prix par cuisine.</h2>
-    <p class="prix-note">Sans contrat. Vous arrêtez quand vous voulez.</p>
+    <p class="prix-note">Sans contrat. Vous arrêtez quand vous voulez. Prix en dollars canadiens, taxes en sus.</p>
   </div>
-  <div class="formules revele" style="--d:80ms">
-    <article class="formule">
-      <h3>Resto</h3>
-      <p class="pour">Pour un restaurant, un bar ou un traiteur.</p>
-      <p class="montant"><b>49&nbsp;$</b><span>par mois</span></p>
-      <ul>
-        <li>Tout le registre : froid, chaud, refroidissement, nettoyage, livraisons</li>
-        <li>Toute l'équipe sur son téléphone</li>
-        <li>Alertes sur le téléphone</li>
-        <li>Allergènes des plats, avec affiche QR pour les clients</li>
-        <li>Rappels d'aliments de l'ACIA</li>
-        <li>Rapport pour l'inspecteur</li>
-      </ul>
-      <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
-    </article>
-    <article class="formule">
-      <h3>Groupe</h3>
-      <p class="pour">Pour plusieurs établissements, les résidences pour aînés et les CPE.</p>
-      <p class="montant"><b>99&nbsp;$</b><span>par mois, par établissement</span></p>
-      <ul>
-        <li>Tout ce qu'il y a dans Resto</li>
-        <li>Tableau de tous vos établissements, avec un score chaque semaine</li>
-        <li>Capteurs de température branchés, avec alerte si un frigo chauffe</li>
-        <li>Inspection maison du mois</li>
-        <li>Versions pour RPA et CPE</li>
-        <li>On vous aide à tout installer</li>
-      </ul>
-      <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
-    </article>
+  <div class="tarif-zone">
+    <table class="tarif">
+      <caption class="cache">Les deux formules de Cuisto</caption>
+      <thead>
+        <tr><td></td>
+          <th scope="col"><span class="nom">Resto</span><span class="pour">Un restaurant, un bar, un traiteur</span><span class="montant">49&nbsp;$</span><span class="par">par mois</span></th>
+          <th scope="col"><span class="nom">Groupe</span><span class="pour">Plusieurs sites, RPA et CPE</span><span class="montant">99&nbsp;$</span><span class="par">par mois et par site</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Registre complet : froid, chaud, refroidissement, nettoyage, livraisons</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Toute l'équipe sur son téléphone</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Alertes sur le téléphone</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Allergènes des plats, avec affiche QR pour les clients</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Rappels d'aliments de l'ACIA</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Rapport pour l'inspecteur</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Tableau de tous vos établissements, score de la semaine</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Capteurs de température, alerte si un frigo chauffe</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Inspection maison du mois</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Versions pour résidences pour aînés et CPE</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Aide pour tout installer</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+      </tbody>
+    </table>
+    <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
   </div>
-  <p class="prix-taxes revele">Prix en dollars canadiens, taxes en sus.</p>
 </section>
 
 <!-- Comment commencer -->
