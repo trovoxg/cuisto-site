@@ -341,3 +341,24 @@ p { margin: 0; text-wrap: pretty; }
   .pour-qui { grid-template-columns: 1fr; gap: 24px; padding: 72px 0; }
   .fil li:nth-child(n) { margin-left: 0; }
 }
+
+/* ---------- Prix ---------- */
+.prix { width: var(--large); margin: 0 auto; padding: 100px 0; border-top: 1px solid var(--trait); display: grid; grid-template-columns: 0.7fr 1.3fr; gap: 24px 64px; }
+.prix-note { color: var(--doux); margin-top: 16px; max-width: 26ch; }
+.formules { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+.formule { display: flex; flex-direction: column; border-top: 2px solid var(--encre); padding-top: 24px; }
+.formule h3 { font-size: 1.5rem; margin: 0; }
+.formule .pour { color: var(--doux); margin: 6px 0 0; min-height: 3.1em; }
+.montant { margin: 18px 0 20px; }
+.montant b { display: block; font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.montant span { display: block; margin-top: 6px; color: var(--doux); }
+.formule ul { list-style: none; margin: 0 0 28px; padding: 0; flex: 1; }
+.formule li { padding: 10px 0; border-top: 1px solid var(--trait); }
+.formule .bouton { align-self: flex-start; }
+.prix-taxes { grid-column: 2; color: var(--pale); font-size: 0.94rem; margin: 8px 0 0; }
+@media (max-width: 900px) {
+  .prix { grid-template-columns: 1fr; padding: 72px 0; }
+  .formules { grid-template-columns: 1fr; gap: 48px; }
+  .formule .pour { min-height: 0; }
+  .prix-taxes { grid-column: 1; }
+}
