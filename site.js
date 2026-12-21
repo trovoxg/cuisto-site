@@ -54,10 +54,10 @@ const observeVu = new IntersectionObserver((entrees) => {
   for (const e of entrees) {
     if (!e.isIntersecting) continue;
     e.target.classList.add('vu');
-    if (e.target.id === 'thermo' && !calme) {
+    if ((e.target.id === 'thermo' || e.target.id === 'plage-vue') && !calme) {
       e.target.querySelectorAll('[data-compte]').forEach((b, i) => setTimeout(() => compter(b), 300 + i * 140));
     }
     observeVu.unobserve(e.target);
   }
 }, { rootMargin: '0px 0px -12% 0px', threshold: 0.15 });
-document.querySelectorAll('.revele, #thermo, #feuilles').forEach((el) => observeVu.observe(el));
+document.querySelectorAll('.revele, #thermo, #plage-vue, #feuilles').forEach((el) => observeVu.observe(el));

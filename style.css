@@ -353,3 +353,37 @@ p { margin: 0; text-wrap: pretty; }
   .tarif tbody th { font-size: 0.92rem; }
   .tarif .pour { display: none; }
 }
+
+/* ---------- Plage des vaccins : un plancher autant qu'un plafond ---------- */
+.plage { position: relative; margin: 160px 0 150px; }
+.plage-barre { height: 10px; border-radius: 10px; background: var(--chaud); position: relative; overflow: hidden; }
+.plage-ok {
+  position: absolute; top: 0; bottom: 0; left: 23.33%; right: calc(100% - 43.33%);
+  background: #3f7d53; border-radius: 10px;
+  transform: scaleX(0); transform-origin: center;
+  transition: transform 1100ms var(--sortie) 200ms;
+}
+.plage.vu .plage-ok { transform: scaleX(1); }
+.plage-points { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.plage-points li {
+  position: absolute; left: var(--x); bottom: 30px; width: 230px; translate: -50% 0;
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; text-align: center;
+  opacity: 0; transform: translateY(12px); transition: opacity 700ms var(--sortie), transform 700ms var(--sortie);
+  transition-delay: calc(var(--i) * 160ms + 500ms);
+}
+.plage-points li::after { content: ""; position: absolute; left: 50%; bottom: -24px; width: 2px; height: 18px; background: var(--encre); border-radius: 2px; }
+.plage-points li.bas { bottom: auto; top: 34px; }
+.plage-points li.bas::after { bottom: auto; top: -28px; }
+.plage.vu .plage-points li { opacity: 1; transform: none; }
+.plage-points b { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; font-variation-settings: "wdth" 112; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+.plage-points span { font-weight: 700; color: var(--doux); margin-left: 2px; }
+.plage-points small { flex-basis: 100%; color: var(--doux); font-size: 0.86rem; line-height: 1.35; margin-top: 6px; }
+@media (max-width: 720px) {
+  .plage { margin: 130px 0 160px; }
+  .plage-points li { width: 150px; }
+  .plage-points small { font-size: 0.78rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plage-ok { transition: none; transform: scaleX(1); }
+  .plage-points li { opacity: 1; transform: none; transition: none; }
+}
