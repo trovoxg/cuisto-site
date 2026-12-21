@@ -3,54 +3,236 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuisto · Le registre de température de votre établissement</title>
+<title>Cuisto · Le registre de salubrité de votre cuisine</title>
+<meta name="claude:search" content="Site de présentation de Cuisto, une app de registre de salubrité pour les cuisines de restaurant au Québec. Une page blanche et épurée avec un téléphone animé qui montre les écrans de l'app, un thermomètre des températures à respecter et un aperçu du rapport pour l'inspecteur. Page d'accueil de produit, site vitrine, landing page.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<meta name="description" content="Cuisto tient le registre de température sur le téléphone de l&#x27;équipe : cuisines de restaurant d&#x27;un côté, frigos à vaccins de pharmacie de l&#x27;autre.">
+<meta name="description" content="Cuisto remplace les cahiers papier de la cuisine : températures, huîtres, refroidissement, nettoyage. Le rapport pour l'inspecteur du MAPAQ se fait en un bouton.">
 <meta name="theme-color" content="#fafbfa">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
-<body class="page-portes">
+<body>
 <a class="sauter" href="#contenu">Aller au contenu</a>
 
 <header class="nav" id="nav">
-  <span class="marque">Cuisto</span>
+  <a class="marque" href="#" aria-label="Cuisto, accueil">Cuisto</a>
+  <nav aria-label="Principal">
+    <a href="#fonctions">Fonctions</a>
+    <a href="#regles">Les règles</a>
+    <a href="#pour-qui">Pour qui</a>
+    <a href="#prix">Prix</a>
+    <a href="#questions">Questions</a>
+    <a href="pharmacie/">Pharmacies</a>
+  </nav>
   <a class="bouton petit" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
 </header>
 
-<main id="contenu" class="portes-page">
-  <div class="portes-tete">
-    <h1>Le registre de température, sur le téléphone de l&#x27;équipe.</h1>
-    <p>Les relevés, l&#x27;alerte quand ça sort de la plage, et la preuve quand on vous la demande. Les règles ne sont pas les mêmes d&#x27;un métier à l&#x27;autre : prenez votre porte.</p>
+<main id="contenu">
+
+<!-- Héros -->
+<section class="heros">
+  <div class="heros-texte">
+    <h1 class="titre-anime" aria-label="Le registre de salubrité de votre cuisine, dans votre poche.">
+      <span class="ligne"><span>Le registre</span></span>
+      <span class="ligne"><span>de salubrité</span></span>
+      <span class="ligne"><span>de votre cuisine,</span></span>
+      <span class="ligne"><span class="doux">dans votre poche.</span></span>
+    </h1>
+    <p class="chapeau apparait" style="--d:520ms">Températures, huîtres, refroidissement, nettoyage. Cuisto remplace les cahiers papier et prépare le rapport pour l'inspecteur du MAPAQ.</p>
+    <div class="actions apparait" style="--d:640ms">
+      <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+      <a class="lien-fleche" href="#fonctions">Voir comment ça marche</a>
+    </div>
+    <p class="mini apparait" style="--d:740ms">Sur iPhone et Android. Rien à installer, aucun compte à créer.</p>
   </div>
 
-  <ul class="portes">
-    <li>
-      <a href="restaurants/">
-        <b class="portes-nom">Restaurants et cuisines</b>
-        <span class="portes-qui">Restaurants, bars, traiteurs, résidences pour aînés, CPE</span>
-        <span class="portes-chiffres"><span><b>4</b><i>°C</i></span><span><b>-18</b><i>°C</i></span><span><b>60</b><i>°C</i></span></span>
-        <span class="portes-note">Frigos, congélateurs, service chaud. Refroidissement, huîtres, préparations, nettoyage, livraisons. Rapport pour l&#x27;inspecteur.</span>
-        <span class="portes-lien">Voir le registre de cuisine</span>
-      </a>
-    </li>
-    <li>
-      <a href="pharmacie/">
-        <b class="portes-nom">Pharmacies et cliniques</b>
-        <span class="portes-qui">Pharmacies, cliniques, GMF, points de vaccination</span>
-        <span class="portes-chiffres"><span><b>2</b><i>°C</i></span><span class="entre">à</span><span><b>8</b><i>°C</i></span></span>
-        <span class="portes-note">Le frigo à vaccins. Trois températures par relevé, fiche de bris de la chaîne de froid, registre gardé quatre ans.</span>
-        <span class="portes-lien">Voir le registre des vaccins</span>
-      </a>
-    </li>
+  <div class="heros-visuel" id="heros-visuel">
+    <div class="telephone incline" id="tel-heros">
+      <div class="ecran"><img src="img/aujourdhui.jpg" width="692" height="1498" alt="L'écran Aujourd'hui de Cuisto : relevés à faire, refroidissement en retard, préparations à jeter." fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Bascule vers le côté pharmacie -->
+<section class="bascule" aria-label="Cuisto pour les pharmacies et les cliniques">
+  <a href="pharmacie/">
+    <span class="bascule-txt">
+      <b>Vous êtes une pharmacie ou une clinique&nbsp;?</b>
+      <span>Le frigo à vaccins a ses propres règles : entre 2 et 8&nbsp;°C, trois températures par relevé, et une fiche de bris quand ça sort de la plage. Cuisto a un mode fait pour ça.</span>
+    </span>
+    <span class="bascule-chiffre"><b>2</b><i>à</i><b>8</b><i>°C</i></span>
+    <span class="bascule-lien">Voir le registre des vaccins</span>
+  </a>
+</section>
+
+<!-- Défilement avec le téléphone fixe -->
+<section class="fonctions" id="fonctions" aria-label="Ce que Cuisto fait">
+  <div class="fonctions-tel" aria-hidden="true">
+    <div class="telephone" id="tel-fixe">
+      <div class="ecran">
+        <img class="vue actif" data-vue="0" src="img/temperatures.jpg" width="692" height="1498" alt="" loading="lazy">
+        <img class="vue" data-vue="1" src="img/chaud.jpg" width="692" height="1498" alt="" loading="lazy">
+        <img class="vue" data-vue="2" src="img/nettoyage.jpg" width="692" height="1498" alt="" loading="lazy">
+        <img class="vue" data-vue="3" src="img/huitres.jpg" width="692" height="1498" alt="" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="etapes">
+    <article class="etape" data-vue="0">
+      <h2>Le froid, deux fois par jour.</h2>
+      <p>Chaque frigo et congélateur a sa fiche. On tape la température, Cuisto la compare au maximum : 4 °C au frigo, -18 °C au congélateur. Au-dessus, l'app demande ce que vous avez fait.</p>
+      <div class="tel-mobile"><div class="telephone"><div class="ecran"><img src="img/temperatures.jpg" width="692" height="1498" alt="L'écran Températures, avec une jauge et la courbe des derniers relevés." loading="lazy"></div></div></div>
+    </article>
+    <article class="etape" data-vue="1">
+      <h2>Le chaud et la cuisson.</h2>
+      <p>Bain-marie et table chaude à 60 °C ou plus. À la fin de la cuisson, on note la température au cœur : volaille, viande hachée, poisson. Cuisto connaît le minimum de chacun.</p>
+      <div class="tel-mobile"><div class="telephone"><div class="ecran"><img src="img/chaud.jpg" width="692" height="1498" alt="L'écran Au chaud, avec le bain-marie du buffet." loading="lazy"></div></div></div>
+    </article>
+    <article class="etape" data-vue="2">
+      <h2>Le nettoyage, coché et daté.</h2>
+      <p>Une liste pour chaque jour, chaque semaine et chaque mois. On coche, Cuisto garde le jour et l'heure. Le lendemain, la liste du jour repart à zéro toute seule.</p>
+      <div class="tel-mobile"><div class="telephone"><div class="ecran"><img src="img/nettoyage.jpg" width="692" height="1498" alt="L'écran Nettoyage, avec la liste de chaque jour." loading="lazy"></div></div></div>
+    </article>
+    <article class="etape" data-vue="3">
+      <h2>Les huîtres, lot par lot.</h2>
+      <p>Une photo de l'étiquette suffit : Cuisto lit le numéro de lot, la date et le lieu de récolte. Il calcule jusqu'à quand garder l'étiquette et vous prévient quand vous pouvez la jeter.</p>
+      <div class="tel-mobile"><div class="telephone"><div class="ecran"><img src="img/huitres.jpg" width="692" height="1498" alt="L'écran Huîtres, avec un lot et son étiquette." loading="lazy"></div></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- Le thermomètre -->
+<section class="regles" id="regles">
+  <div class="entete revele">
+    <h2>Les chiffres que l'inspecteur regarde.</h2>
+    <p>Cuisto les connaît par cœur, pour que votre équipe n'ait pas à les retenir.</p>
+  </div>
+  <div class="thermo" id="thermo">
+    <div class="thermo-piste"><div class="thermo-mercure"></div></div>
+    <ol class="thermo-points">
+      <li style="--t:-18; --i:0"><b data-compte="-18">-18</b><span>°C</span><small>Congélateur, au maximum</small></li>
+      <li style="--t:4; --i:1"><b data-compte="4">4</b><span>°C</span><small>Réfrigérateur, au maximum</small></li>
+      <li style="--t:21; --i:2" class="bas"><b data-compte="21">21</b><span>°C</span><small>Refroidissement : atteint en moins de 2 h</small></li>
+      <li style="--t:60; --i:3"><b data-compte="60">60</b><span>°C</span><small>Maintien au chaud, au minimum</small></li>
+      <li style="--t:74; --i:4" class="bas"><b data-compte="74">74</b><span>°C</span><small>Volaille, au cœur</small></li>
+    </ol>
+  </div>
+  <p class="sources revele">Règles du MAPAQ, de l'ACIA et de Santé Canada. Cuisto aide à tenir les registres ; il ne remplace pas l'inspection.</p>
+</section>
+
+<!-- Le rapport -->
+<section class="rapport">
+  <div class="rapport-texte revele">
+    <h2>Le jour de l'inspection, un seul bouton.</h2>
+    <p>Cuisto prépare un PDF complet : une page résumé, puis chaque registre de la période choisie. Les problèmes sont surlignés, avec la mesure prise juste à côté.</p>
+    <ul class="liste-traits">
+      <li>Huîtres, températures, cuisson, refroidissement, nettoyage, livraisons</li>
+      <li>Sur une semaine, un mois ou depuis le début</li>
+      <li>Aussi en fichier pour Excel</li>
+    </ul>
+  </div>
+  <div class="feuilles" id="feuilles" aria-hidden="true">
+    <div class="feuille arriere"></div>
+    <div class="feuille avant">
+      <p class="f-marque">Registre de salubrité</p>
+      <p class="f-titre">Chez Marcel</p>
+      <p class="f-periode">Du 19 novembre au 19 décembre 2026</p>
+      <table>
+        <tr><th>Températures des appareils de froid</th><td>58 relevés</td><td class="ok">Tous conformes</td></tr>
+        <tr><th>Températures au chaud</th><td>24 relevés</td><td class="ok">Toutes conformes</td></tr>
+        <tr class="hors"><th>Refroidissement</th><td>9 refroidissements</td><td>1 hors délai, mesure notée</td></tr>
+        <tr><th>Nettoyage</th><td>212 cochés</td><td></td></tr>
+        <tr><th>Thermomètres</th><td>1 vérification</td><td class="ok">Tous justes</td></tr>
+        <tr><th>Huîtres et mollusques</th><td>6 lots</td><td>4 étiquettes conservées</td></tr>
+      </table>
+      <div class="f-lignes"><span></span><span></span><span></span><span class="court"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Pour qui -->
+<section class="pour-qui" id="pour-qui">
+  <h2 class="revele">Pas seulement les restaurants.</h2>
+  <ul class="revele" style="--d:80ms">
+    <li><a href="#fonctions"><b>Restaurants et bars</b><span>Huîtres, températures, cuisson, refroidissement, nettoyage.</span></a></li>
+    <li><a href="rpa/"><b>Résidences pour aînés</b><span>Trois repas par jour, des équipes qui se relaient, un seul registre.</span></a></li>
+    <li><a href="cpe/"><b>CPE et garderies</b><span>Biberons, chaises hautes, frigos : la cuisine des enfants, notée chaque jour.</span></a></li>
+    <li><a href="pharmacie/"><b>Pharmacies et cliniques</b><span>Le frigo à vaccins : trois températures par relevé, 2 à 8 °C, et la fiche de bris.</span></a></li>
   </ul>
+</section>
+
+<!-- Prix -->
+<section class="prix" id="prix">
+  <div>
+    <h2>Un prix par établissement.</h2>
+    <p class="prix-note">Sans contrat. Vous arrêtez quand vous voulez. Prix en dollars canadiens, taxes en sus.</p>
+  </div>
+  <div class="tarif-zone">
+    <table class="tarif">
+      <caption class="cache">Les deux formules de Cuisto</caption>
+      <thead>
+        <tr><td></td>
+          <th scope="col"><span class="nom">Resto</span><span class="pour">Un restaurant, un bar, un traiteur</span><span class="montant">49&nbsp;$</span><span class="par">par mois</span></th>
+          <th scope="col"><span class="nom">Groupe</span><span class="pour">Plusieurs sites, RPA et CPE</span><span class="montant">99&nbsp;$</span><span class="par">par mois et par site</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Registre complet : froid, chaud, refroidissement, nettoyage, livraisons</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Toute l'équipe sur son téléphone</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Alertes sur le téléphone</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Allergènes des plats, avec affiche QR pour les clients</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Rappels d'aliments de l'ACIA</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Rapport pour l'inspecteur</th><td>Inclus</td><td>Inclus</td></tr>
+        <tr><th scope="row">Tableau de tous vos établissements, score de la semaine</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Capteurs de température, alerte si un frigo chauffe</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Inspection maison du mois</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Versions pour résidences pour aînés et CPE</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+        <tr><th scope="row">Aide pour tout installer</th><td class="non"><span aria-hidden="true">–</span><span class="cache">Non inclus</span></td><td>Inclus</td></tr>
+      </tbody>
+    </table>
+    <a class="bouton" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+  </div>
+</section>
+
+<!-- Comment commencer -->
+<section class="debut">
+  <h2 class="revele">Prêt en cinq minutes.</h2>
+  <ol class="trois">
+    <li class="revele" style="--d:0ms"><b>Ouvrez Cuisto sur le téléphone</b><p>Dans Safari ou Chrome, puis « Ajouter à l'écran d'accueil ». Il s'ouvre ensuite comme une vraie app.</p></li>
+    <li class="revele" style="--d:90ms"><b>Ajoutez vos appareils</b><p>Vos frigos, congélateurs et bains-marie, avec le nom que l'équipe utilise déjà.</p></li>
+    <li class="revele" style="--d:180ms"><b>Notez pendant le service</b><p>Cuisto montre chaque matin ce qui reste à faire. Le rapport se fait tout seul.</p></li>
+  </ol>
+</section>
+
+<!-- Questions -->
+<section class="questions" id="questions">
+  <h2 class="revele">Questions</h2>
+  <div class="faq">
+    <details><summary>Faut-il installer quelque chose ?</summary><p>Non. Cuisto s'ouvre dans le navigateur du téléphone et s'ajoute à l'écran d'accueil. Il marche sur iPhone et sur Android, même sans connexion internet.</p></details>
+    <details><summary>Où sont gardées mes données ?</summary><p>Dans votre téléphone. Si vous partagez le registre avec votre équipe, il est aussi gardé sur le serveur de Cuisto, pour que chaque téléphone voie la même chose.</p></details>
+    <details><summary>Toute mon équipe peut-elle s'en servir ?</summary><p>Oui. Partagez le registre avec un lien d'invitation : chaque personne note sur son téléphone, sans compte ni mot de passe, et tout le monde voit le même registre.</p></details>
+    <details><summary>Est-ce que Cuisto remplace l'inspection du MAPAQ ?</summary><p>Non. C'est un outil pour tenir vos registres proprement et repérer un problème à temps. Il ne donne aucune attestation.</p></details>
+    <details><summary>Mon équipe peut-elle s'en servir sans formation ?</summary><p>Oui. Chaque écran fait une seule chose, avec de gros boutons. On tape une température, on coche un nettoyage, c'est tout.</p></details>
+    <details><summary>Et si je n'ai pas d'huîtres ?</summary><p>Aucun problème. Les huîtres sont une partie parmi d'autres. Les températures, la cuisson, le refroidissement et le nettoyage servent à toutes les cuisines.</p></details>
+  </div>
+</section>
+
+<section class="fin">
+  <h2 class="revele">Fermez le cahier.</h2>
+  <p class="revele" style="--d:80ms">Essayez Cuisto pendant votre prochain service.</p>
+  <a class="bouton grand revele" style="--d:160ms" href="https://app.cuistoapp.ca/">Essayer Cuisto</a>
+</section>
+
 </main>
 
 <footer class="pied">
   <span class="marque">Cuisto</span>
-  <span class="pied-liens"><a href="confidentialite/">Confidentialité</a><a href="conditions/">Conditions d&#x27;utilisation</a><span>© 2026 Cuisto</span></span>
+  <span class="pied-liens"><a href="pharmacie/">Pharmacies et cliniques</a><a href="confidentialite/">Confidentialité</a><a href="conditions/">Conditions d'utilisation</a><span>© 2026 Cuisto</span></span>
 </footer>
+
+<script src="site.js?v=6"></script>
 </body>
 </html>
