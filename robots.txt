@@ -1,0 +1,8 @@
+# cuistoapp.ca
+User-agent: *
+Allow: /
+
+# Ancienne adresse, remplacée par une redirection
+Disallow: /restaurants/
+
+Sitemap: https://cuistoapp.ca/sitemap.xml
