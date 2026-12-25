@@ -8,7 +8,7 @@ html { color-scheme: light; }
   --blanc: #ffffff;
   --encre: #161918;
   --doux: #5b6461;
-  --pale: #8a938f;
+  --pale: #69726e;
   --trait: #e4e8e6;
   --froid: #2f6fb0;
   --chaud: #c2412d;
@@ -227,6 +227,7 @@ p { margin: 0; text-wrap: pretty; }
 /* ---------- Fin ---------- */
 .fin { text-align: center; padding: 140px 24px 160px; position: relative; overflow: hidden; }
 .fin h2 { font-size: clamp(3rem, 9vw, 7rem); line-height: 0.95; }
+.fin p a { color: var(--encre); }
 .fin p { margin: 20px auto 36px; font-size: 1.2rem; color: var(--doux); }
 
 .pied { width: var(--large); margin: 0 auto; padding: 28px 0 40px; border-top: 1px solid var(--trait); display: flex; justify-content: space-between; color: var(--pale); font-size: 0.9rem; }
