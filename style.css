@@ -1,18 +1,21 @@
 /* Cuisto · site
-   Même famille que l'app : blanc, encre presque noire, Archivo.
+   Même famille que l'app : crème, vert basilic, une touche de safran, Archivo.
    Un seul vrai moment animé : le téléphone qui reste en place pendant que la page défile. */
 
 html { color-scheme: light; }
 :root {
-  --papier: #fafbfa;
+  --papier: #fefaf1;
+  --marque: #0f6b45;
+  --marque-sombre: #0b4a33;
+  --safran: #ffc13b;
   --blanc: #ffffff;
   --encre: #161918;
   --doux: #5b6461;
   --pale: #69726e;
-  --trait: #e4e8e6;
+  --trait: #ebe4d3;
   --froid: #2f6fb0;
   --chaud: #c2412d;
-  --ok: #2f7a4f;
+  --ok: #0f6b45;
   --alerte-fond: #fbeae6;
 
   --r: 14px;
@@ -35,7 +38,7 @@ a { color: inherit; }
 h1, h2 { font-variation-settings: "wdth" 118; font-weight: 800; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
 h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.02; }
 p { margin: 0; text-wrap: pretty; }
-:focus-visible { outline: 3px solid var(--froid); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 3px solid var(--marque); outline-offset: 3px; border-radius: 6px; }
 
 .sauter { position: absolute; left: 12px; top: -60px; background: var(--encre); color: #fff; padding: 10px 14px; border-radius: 8px; z-index: 100; }
 .sauter:focus { top: 12px; }
@@ -43,26 +46,26 @@ p { margin: 0; text-wrap: pretty; }
 /* ---------- Boutons ---------- */
 .bouton {
   display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px;
-  background: var(--encre); color: #fff; text-decoration: none; font-weight: 700; border-radius: 6px;
+  background: var(--marque); color: #fff; text-decoration: none; font-weight: 700; border-radius: 10px;
   transition: transform 150ms ease, background-color 150ms ease;
 }
-.bouton:hover { background: #2a2f2d; }
+.bouton:hover { background: var(--marque-sombre); }
 .bouton:active { transform: scale(0.97); }
 .bouton.petit { min-height: 42px; padding: 0 18px; font-size: 0.94rem; }
 .bouton.grand { min-height: 60px; padding: 0 34px; font-size: 1.08rem; }
 .lien-fleche { font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; }
-.lien-fleche { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.lien-fleche { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--safran); text-underline-offset: 5px; }
 .lien-fleche:hover { color: var(--doux); }
 
 /* ---------- Barre du haut ---------- */
 .nav {
   position: fixed; inset: 0 0 auto; z-index: 50; height: 68px;
   display: flex; align-items: center; gap: 28px; padding: 0 max(24px, calc((100vw - 1180px) / 2));
-  background: rgba(250, 251, 250, 0); border-bottom: 1px solid transparent;
+  background: rgba(254, 250, 241, 0); border-bottom: 1px solid transparent;
   transition: background-color 200ms ease, border-color 200ms ease;
 }
-.nav.colle { background: rgba(250, 251, 250, 0.96); border-bottom-color: var(--trait); }
-.marque { font-weight: 800; font-variation-settings: "wdth" 125; font-size: 1.35rem; letter-spacing: -0.02em; text-decoration: none; }
+.nav.colle { background: rgba(254, 250, 241, 0.96); border-bottom-color: var(--trait); }
+.marque { font-weight: 800; font-variation-settings: "wdth" 125; font-size: 1.35rem; letter-spacing: -0.02em; text-decoration: none; color: var(--marque-sombre); }
 .nav nav { display: flex; gap: 24px; margin-left: auto; }
 .nav nav a { text-decoration: none; color: var(--doux); font-weight: 600; font-size: 0.95rem; transition: color 150ms ease; }
 .nav nav a:hover { color: var(--encre); }
@@ -80,7 +83,7 @@ p { margin: 0; text-wrap: pretty; }
 .titre-anime .ligne:nth-child(2) > span { animation-delay: 80ms; }
 .titre-anime .ligne:nth-child(3) > span { animation-delay: 160ms; }
 .titre-anime .ligne:nth-child(4) > span { animation-delay: 240ms; }
-.titre-anime .doux { color: var(--pale); }
+.titre-anime .doux { color: var(--marque); }
 @keyframes monte { to { transform: none; } }
 
 .chapeau { font-size: clamp(1.08rem, 1.6vw, 1.28rem); color: var(--doux); max-width: 34ch; margin-top: 28px; line-height: 1.5; }
@@ -202,7 +205,7 @@ p { margin: 0; text-wrap: pretty; }
 .debut { width: var(--large); margin: 0 auto; padding: 100px 0; border-top: 1px solid var(--trait); }
 .trois { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; counter-reset: n; }
 .trois li { counter-increment: n; }
-.trois li::before { content: counter(n); display: block; font-size: 3.4rem; font-weight: 800; font-variation-settings: "wdth" 125; line-height: 1; color: var(--trait); margin-bottom: 18px; }
+.trois li::before { content: counter(n); display: block; font-size: 3.4rem; font-weight: 800; font-variation-settings: "wdth" 125; line-height: 1; color: var(--safran); margin-bottom: 18px; }
 .trois b { font-size: 1.2rem; display: block; }
 .trois p { margin-top: 8px; color: var(--doux); }
 
@@ -231,7 +234,7 @@ p { margin: 0; text-wrap: pretty; }
 .fin p { margin: 20px auto 36px; font-size: 1.2rem; color: var(--doux); }
 
 .pied { width: var(--large); margin: 0 auto; padding: 28px 0 40px; border-top: 1px solid var(--trait); display: flex; justify-content: space-between; color: var(--pale); font-size: 0.9rem; }
-.pied .marque { font-size: 1.05rem; color: var(--encre); }
+.pied .marque { font-size: 1.05rem; color: var(--marque-sombre); }
 .pied-liens { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .pied-liens a { color: var(--doux); }
 .pied-liens a:hover { color: var(--encre); }
@@ -246,7 +249,7 @@ p { margin: 0; text-wrap: pretty; }
 .legal p, .legal ul { margin: 12px 0 0; max-width: 68ch; }
 .legal ul { padding-left: 1.2em; }
 .legal li { margin-top: 6px; }
-.legal a { color: var(--froid); }
+.legal a { color: var(--marque); }
 
 /* ---------- Révélation au défilement ---------- */
 /* Le texte est là tout de suite : pas d'apparition au défilement. */
@@ -322,8 +325,8 @@ p { margin: 0; text-wrap: pretty; }
 .pour-qui a { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 24px 0; color: inherit; text-decoration: none; }
 .pour-qui a b { font-size: 1.3rem; }
 .pour-qui a span { grid-column: 1; color: var(--doux); }
-.pour-qui a::after { content: "Voir"; grid-row: 1 / span 2; grid-column: 2; align-self: center; font-weight: 700; color: var(--froid); }
-.pour-qui a:hover b, .pour-qui a:focus-visible b { color: var(--froid); }
+.pour-qui a::after { content: "Voir"; grid-row: 1 / span 2; grid-column: 2; align-self: center; font-weight: 700; color: var(--marque); }
+.pour-qui a:hover b, .pour-qui a:focus-visible b { color: var(--marque); }
 @media (max-width: 900px) {
   .pour-qui { grid-template-columns: 1fr; gap: 24px; padding: 72px 0; }
   .fil li:nth-child(n) { margin-left: 0; }
@@ -360,7 +363,7 @@ p { margin: 0; text-wrap: pretty; }
 .plage-barre { height: 10px; border-radius: 10px; background: var(--chaud); position: relative; overflow: hidden; }
 .plage-ok {
   position: absolute; top: 0; bottom: 0; left: 23.33%; right: calc(100% - 43.33%);
-  background: #3f7d53; border-radius: 10px;
+  background: var(--marque); border-radius: 10px;
   transform: scaleX(0); transform-origin: center;
   transition: transform 1100ms var(--sortie) 200ms;
 }
@@ -390,18 +393,18 @@ p { margin: 0; text-wrap: pretty; }
 }
 
 /* ---------- Bascule vers le côté pharmacie ---------- */
-.bascule { background: var(--encre); color: var(--papier); }
+.bascule { background: var(--marque-sombre); color: var(--papier); }
 .bascule a {
   width: var(--large); margin: 0 auto; padding: 34px 0; color: inherit; text-decoration: none;
   display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 20px 48px;
 }
 .bascule-txt { display: grid; gap: 7px; max-width: 62ch; }
 .bascule-txt b { font-size: 1.22rem; font-weight: 800; letter-spacing: -0.015em; }
-.bascule-txt > span { color: #b9c2bf; line-height: 1.5; font-size: 0.98rem; }
+.bascule-txt > span { color: #bfe0cf; line-height: 1.5; font-size: 0.98rem; }
 .bascule-chiffre { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
 .bascule-chiffre b { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em; font-variation-settings: "wdth" 112; font-variant-numeric: tabular-nums; }
-.bascule-chiffre i { font-style: normal; color: #b9c2bf; font-weight: 400; font-size: 0.95rem; }
-.bascule-lien { font-weight: 700; white-space: nowrap; border-bottom: 2px solid #5f6b67; padding-bottom: 3px; }
+.bascule-chiffre i { font-style: normal; color: #bfe0cf; font-weight: 400; font-size: 0.95rem; }
+.bascule-lien { font-weight: 700; white-space: nowrap; border-bottom: 2px solid var(--safran); padding-bottom: 3px; }
 .bascule a:hover .bascule-lien, .bascule a:focus-visible .bascule-lien { border-bottom-color: var(--papier); }
 .bascule a:focus-visible { outline: 2px solid var(--papier); outline-offset: -6px; }
 @media (max-width: 860px) {
