@@ -92,7 +92,7 @@ p { margin: 0; text-wrap: pretty; }
 .apparait { opacity: 0; transform: translateY(14px); animation: entre 900ms var(--sortie) var(--d, 0ms) forwards; }
 @keyframes entre { to { opacity: 1; transform: none; } }
 
-.heros-visuel { position: relative; display: grid; place-items: center; perspective: 1600px; }
+.heros-visuel { position: relative; display: grid; place-items: center; }
 
 /* ---------- Téléphone ---------- */
 .telephone {
@@ -102,25 +102,17 @@ p { margin: 0; text-wrap: pretty; }
   box-shadow:
     inset 0 0 0 1.5px rgba(255, 255, 255, 0.10),
     inset 0 0 0 5px #050606,
-    0 2px 4px rgba(16, 24, 22, 0.06),
-    0 30px 60px -20px rgba(16, 24, 22, 0.28),
-    0 60px 120px -40px rgba(16, 24, 22, 0.22);
+    0 24px 48px -12px rgba(16, 24, 22, 0.26);
 }
 .telephone::before {   /* l'îlot en haut de l'écran */
   content: ""; position: absolute; z-index: 3; top: 22px; left: 50%; width: 30%; height: 26px;
   transform: translateX(-50%); background: #050606; border-radius: 20px;
 }
-.telephone::after {   /* reflet sur la vitre */
-  content: ""; position: absolute; inset: 11px; z-index: 2; border-radius: 44px; pointer-events: none;
-  background: linear-gradient(115deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 32%);
-}
 .ecran { position: relative; width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: #f4f6f5; }
-.ecran img { width: 100%; height: 100%; object-fit: cover; object-position: top; backface-visibility: hidden; }
+.ecran img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
-.telephone.incline {
-  transform: rotateX(calc(16deg * (1 - var(--p, 0)))) rotateY(calc(-14deg * (1 - var(--p, 0)))) rotateZ(calc(3deg * (1 - var(--p, 0))))
-             translateY(calc(var(--p, 0) * -30px));
-  transform-style: preserve-3d; will-change: transform;
+.telephone.incline {   /* droit : une inclinaison en 3D rend le texte de l'écran flou */
+  transform: translateY(calc(var(--p, 0) * -30px));
   opacity: 0; animation: telEntre 1400ms var(--sortie) 200ms forwards;
 }
 @keyframes telEntre { from { opacity: 0; translate: 0 80px; } to { opacity: 1; translate: 0 0; } }
@@ -262,7 +254,7 @@ p { margin: 0; text-wrap: pretty; }
   .heros { grid-template-columns: 1fr; min-height: auto; padding: 110px 0 40px; gap: 56px; }
   .heros-visuel { padding-bottom: 20px; }
   .telephone { --w: 270px; border-radius: 46px; }
-  .telephone::after, .ecran { border-radius: 37px; }
+  .ecran { border-radius: 37px; }
   .notif { left: 0; bottom: 10%; }
 
   .fonctions { grid-template-columns: 1fr; gap: 0; padding-top: 20px; }

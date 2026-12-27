@@ -5,7 +5,7 @@ const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nav = document.getElementById('nav');
 const telHeros = document.getElementById('tel-heros');
 
-// Barre du haut qui prend un fond, et téléphone du héros qui se redresse en défilant
+// Barre du haut qui prend un fond, et téléphone du héros qui monte un peu en défilant
 let attente = false;
 function auDefilement() {
   attente = false;
